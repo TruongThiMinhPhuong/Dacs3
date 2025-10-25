@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item
+    android:id="@+id/mnuQLTK"
+    android:title="Quản lý tài khoản">
+</item>
+    <item
+        android:id="@+id/mnuAddFood"
+        android:title="Thêm Food">
+    </item>
+    <item
+        android:id="@+id/mnuLogout"
+        android:title="Đăng xuất">
+    </item>
+</menu>
